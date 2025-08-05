@@ -126,7 +126,7 @@ config/        # Config loader (TOML/YAML/JSON)
 ### 1. Clone the Repository
 
 ```sh
-git clone https://github.com/yourusername/rstreamer.git
+git clone https://github.com/dikaheni89/universal-cctv-streamer.git
 cd rstreamer
 ```
 
