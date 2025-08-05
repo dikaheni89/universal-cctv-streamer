@@ -1,0 +1,16 @@
+[package]
+name = "rstreamer-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+core = { path = "../core" }
+api = { path = "../api" }
+config = { path = "../config" }
+jni = { path = "../jni" }
+napi = { path = "../napi" }
+php_ext = { path = "../php_ext" }
+resource = { path = "../resource" }
+rest = { path = "../rest" }
+transcoder = { path = "../transcoder" }
+wasm = { path = "../wasm" }

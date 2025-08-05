@@ -1,0 +1,14 @@
+[workspace]
+resolver = "1"
+members = [
+    "core",
+    "api",
+    "napi",
+    "jni",
+    "php_ext",
+    "wasm",
+    "rest",
+    "transcoder",
+    "resource",
+    "config"
+, "rstreamer-cli"]
