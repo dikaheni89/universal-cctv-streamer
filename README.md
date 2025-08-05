@@ -20,12 +20,19 @@ Supports bindings for:
 
 ---
 
----
-
 ## 🌐 Architecture
 
-### Sequence diagram [<a href="https://mermaid.live/edit#pako:eNqFVm1v4jgQ_iuRV3ufAiFAgESnlVrKqV0t3YhkX3ThPpgwgewGJ3KcFq7qfz_bcV7L3lbUscczjx9m5nF4QWG6B-SgKEmfwyOmTPPvtkTjf-_fa8skBsK0myxL4hCzOCV5ubcBHLJAjn_uqPHhG-wMz9v8U-4-csiPXiAewx-5dFidMwp5bviXDLyQxhlTvh_xEw7EIE5RNvfeDfi_xlGV5TM7Ag3kqEjlaqfmehuTfUwO2id8AapoPt64DwHBWTygJQ1BqcWhCqq4PD4EP0gsPSWl7jantPruB3Bmg-yYVZCC6OrMgOQ8Pcrz2423DsQgPW5p-pwDNcTh2jrdFwkov83K8wMxGIeNu5TOnLHmAX0C2v-Cy5SC5l1yBic-P2UpEWlQQL7nPpAD5LwofGps_LVr3Pu-KzHLHYXnMQr4JMCCcqqtMcEHoNJ1Awm-6Nq6SFicJXBWQT7FJBedQoNmaqyIfMrA-_FsavDBMr66toq62eOMxU8QVBOeUEYxAxnxh3ZbRBHQJsEbyNOChhBUkw61pfvFWK_WxsNnnkQSs7TKkCjypsiZmJTlVxvLlETxISgfhpsUh5hIKAXbz7AoIyU40Tx5usrtcul_DcSgLfEJKDYkhMqd8nxTq1I4LK3bkpMgEPYlpA0GH2SX9m2iefo20ShtgfWCW8bGU7axMPHe7lkaJ9HCwlI2eNfWeJXq-5WtIfxGkTwLdWUaXcqomjyn1zWUXLo2cUbXIph0LfXp9ZHifKmdvmgqEo14uvZGKV17o4CuveryHrrq5a617Mn_Ufhf_D7ua_sqq2Z9lVyzvsax0uVboi1SgmlB5fWvBHniSWxL7Cqx1lafVGurS-itFO8ww0pljRy1wfBK3epgj10S3njlOkxwnt9BxCdCk_wtk2tRnCTOOzAjKwI9ZzT9Cc67kWnN7Z1aDp7jPTs64-zcQ9mVTV1hRBOwIqvGmGJzugh_hxHyHKkyKyaLyIJFjWLuLBiPfocCVYoUk4hzGdUYMLPM0a8wWkjl_aKXl4cuLgedS08vhd2krB0h1KtzweqlRnUhS10qsUpOB7-ukt50iN50hF51gF41oC7wVYs0qWpjyh6ovj_S0YHGe-QwWoCO-BV9wmKJXkTIFvFvcoItcvh0j-nPLdqSVx6TYfJ3mp6qMJoWhyNyIpzkfFVke_6auovxgeLGBQjnu0wLwpAzns0kBnJe0Bk5A3toLyz-mYwno_liOrV1dEGOac6H9mhu2hNzYo7Hpj191dG_8lhzaE5nM-5rz0aWaZr2XEewF6-1dfmLTP4we_0P98D82Q">live editor</a>]
-
+```mermaid
+sequenceDiagram
+Alice->>John: Hello John, how are you?
+loop HealthCheck
+    John->>John: Fight against hypochondria
+end
+Note right of John: Rational thoughts!
+John-->>Alice: Great!
+John->>Bob: How about you?
+Bob-->>John: Jolly good!
+```
 ---
 
 ## 🧩 Project Structure
